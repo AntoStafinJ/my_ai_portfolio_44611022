@@ -1,1 +1,1 @@
-miniproject44611022.streamlit.app
+https://miniproject44611022.streamlit.app/
