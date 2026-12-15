@@ -1,7 +1,7 @@
 # Personal Generative AI Portfolio
 
-- **Student Name:** *(Add your full name here)*
-- **Course / Batch:** Generative AI Module *(Add your batch/roll number)*
+- **Student Name:** Anto Stafin J
+- **Course / Batch:** CSE AIML (Roll No: `44611022`)
 - **GitHub Username:** `AntoStafinJ`
 - **Live Mini-Project App:** https://miniproject44611022.streamlit.app/
 

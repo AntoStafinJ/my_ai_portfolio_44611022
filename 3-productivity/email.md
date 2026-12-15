@@ -20,7 +20,8 @@ I have completed my individual Generative AI mini-project (**AI-33: Fitness Log 
 Please let me know if you need any additional details for review.
 
 Best regards,
-*(Your Name)*
+Anto Stafin J
+CSE AIML | Roll No: 44611022
 GitHub: `AntoStafinJ`
 
 ## What I Verified
