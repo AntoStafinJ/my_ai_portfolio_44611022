@@ -515,7 +515,7 @@ def render_app() -> None:
     pb_df = compute_personal_bests(df)
 
     with st.expander("Preview Workout Log Data", expanded=False):
-        st.dataframe(df.drop(columns=["week_start"]), use_container_width=True, height=260)
+        st.dataframe(df.drop(columns=["week_start"]), width="stretch", height=260)
 
     # Week selector
     available_weeks = weekly_df["week_start"].tolist()
@@ -578,7 +578,7 @@ def render_app() -> None:
             )
             .properties(height=280, title=f"{selected_ex} Progress Over Time")
         )
-        st.altair_chart(ex_chart, use_container_width=True)
+        st.altair_chart(ex_chart, width="stretch")
 
         weekly_chart_df = weekly_df.copy()
         weekly_chart_df["week_label"] = weekly_chart_df["week_start"].astype(str)
@@ -592,11 +592,11 @@ def render_app() -> None:
             )
             .properties(height=220, title="Weekly Rep Volume Trend")
         )
-        st.altair_chart(vol_chart, use_container_width=True)
+        st.altair_chart(vol_chart, width="stretch")
 
     with c_right:
         st.subheader("Personal Bests (All-Time)")
-        st.dataframe(pb_df, use_container_width=True, height=520)
+        st.dataframe(pb_df, width="stretch", height=520)
 
     # AI Coaching Section
     st.divider()
@@ -712,7 +712,7 @@ def render_app() -> None:
             st.markdown("### Next Week's Plan")
             plan_df = pd.DataFrame(cleaned_plan)
             plan_df["planned_rep_volume"] = plan_df["sets"] * plan_df["reps"]
-            st.dataframe(plan_df, use_container_width=True)
+            st.dataframe(plan_df, width="stretch")
 
             with st.expander("View Raw Plan JSON"):
                 st.json(cleaned_plan)
