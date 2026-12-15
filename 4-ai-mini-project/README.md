@@ -47,4 +47,4 @@ streamlit run app.py
 
 ## Live App Link
 
-- *Pending deployment to Streamlit Community Cloud (add your `https://<your-app>.streamlit.app` link here after pushing to GitHub).*
+- **Streamlit Community Cloud:** https://miniproject44611022.streamlit.app/
